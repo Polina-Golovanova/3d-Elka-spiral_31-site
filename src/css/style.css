@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle, #1b2a59, #090e24);
+    height: 100vh;
+    overflow: hidden;
+    color: white;
+    user-select: none;
+}
+
+#canvas-box {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.top-bar {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 6;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(16, 33, 84, 0.8);
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1px solid #5c85ff;
+    font-size: 15px;
+}
+
+.reset-small {
+    background: transparent;
+    color: gold;
+    border: 1px solid gold;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.reset-small:hover {
+    background: gold;
+    color: #1a337e;
+}
+
+.text-bottom {
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    z-index: 5;
+    font-size: 15px;
+    pointer-events: none;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.7);
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.hide {
+    display: none;
+}
+
+.popup-box {
+    background: #1a337e;
+    border: 2px solid #5c85ff;
+    border-radius: 15px;
+    padding: 25px;
+    width: 350px;
+    text-align: center;
+}
+
+.popup-box h2 {
+    color: gold;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.popup-box p {
+    margin-bottom: 15px;
+}
+
+#user-ans {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #7ea2ff;
+    background: #102154;
+    color: white;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.error {
+    height: 18px;
+    font-size: 13px;
+    color: #ff6b6b;
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.white { background: white; color: #1a337e; }
+.yellow { background: gold; color: #1a337e; }
+
+.win-box {
+    border-color: gold;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.45);
+}
+
+.win-box h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}

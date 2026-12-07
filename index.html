@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Новогодний квест</title>
+    <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+    <div id="canvas-box"></div>
+
+    <div class="top-bar">
+        <span id="score-text">Горит: 0 / 31</span>
+        <button id="top-reset-btn" class="reset-small">Начать заново</button>
+    </div>
+
+    <p class="text-bottom">Кликни на шарик (1 → 31 снизу вверх) — реши квест, и он загорится! Ёлку можно крутить мышкой.</p>
+
+    <div id="popup" class="popup hide">
+        <div class="popup-box">
+            <h2 id="title-num">Шарик №1</h2>
+            <p id="q-text">Вопрос</p>
+            <input type="text" id="user-ans" placeholder="Ответ писать сюда..." autocomplete="off">
+            <p id="err-msg" class="error"></p>
+            
+            <div class="btns">
+                <button id="btn-ok" class="btn white">Ответить</button>
+                <button id="btn-no" class="btn yellow">Позже</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="win-popup" class="popup hide">
+        <div class="popup-box win-box">
+            <h2>🎉 Ура! Все шарики горят! 🎉</h2>
+            <p>Ты разгадал все 31 загадку и полностью нарядил 3D-ёлку! С наступающим Новым годом!</p>
+            <div class="btns">
+                <button id="btn-win-close" class="btn white">Полюбоваться ёлкой</button>
+                <button id="btn-restart" class="btn yellow">Сыграть ещё раз</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/src/ts/main.ts"></script>
+</body>
+</html>
